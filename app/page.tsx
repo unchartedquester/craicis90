@@ -49,7 +49,7 @@ export default async function Home({
       <Flash error={sp.error} msg={sp.msg} />
       {!profile && page === 1 && !kind && !tag && !q && (
         <section className="hero">
-          <h1>The craic was ninety.</h1>
+          <h1>Craic Is 90</h1>
           <p>
             A home for your articles, short stories, poems and debates. Write something, tag it, and once
             it&apos;s had a read-over it goes out to everyone.

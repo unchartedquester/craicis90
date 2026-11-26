@@ -6,7 +6,7 @@ import { signOut } from "./actions";
 
 export const metadata: Metadata = {
   title: { default: "Craic Is 90 · stories, poems, articles & debates", template: "%s · Craic Is 90" },
-  description: "A community space to share articles, short stories, poems and debates. The craic was ninety.",
+  description: "Craic Is 90: a community space to share articles, short stories, poems and debates.",
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://craicis90.com"),
 };
 
